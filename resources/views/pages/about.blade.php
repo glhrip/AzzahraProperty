@@ -78,7 +78,7 @@
     </section>
 
     <!-- CTA -->
-    <section class="section">
+    <section class="section" style="padding-bottom: 30px">
         <div class="container">
             <div class="about-cta-box">
                 <h2>

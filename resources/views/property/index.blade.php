@@ -2,7 +2,7 @@
 
 @section('content')
     <!-- HEADER -->
-    <section class="section">
+    <section class="section" style="padding-top: 70px">
         <div class="container listing-header">
             <h1 class="section-title">
                 Paket Investasi Kos Eksklusif
@@ -14,25 +14,8 @@
         </div>
     </section>
 
-    <!-- FILTER (OPSIONAL, SIAP DIPAKAI NANTI) -->
-    <section class="section">
-        <div class="container">
-            <div class="filter-box mb-10">
-                <select disabled>
-                    <option>Semua Paket</option>
-                </select>
-                <select disabled>
-                    <option>Semua Lokasi</option>
-                </select>
-                <select disabled>
-                    <option>ROI Tertinggi</option>
-                </select>
-            </div>
-        </div>
-    </section>
-
     <!-- LISTING -->
-    <section class="section">
+    <section class="section" style="padding-bottom: 40px">
         <div class="container">
             <div class="grid-3">
 

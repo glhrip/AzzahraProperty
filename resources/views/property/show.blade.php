@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-    <section class="section">
+    <section class="section" style="padding: 70px 20px">
         <div class="container">
 
             @php

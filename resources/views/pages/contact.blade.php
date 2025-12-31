@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-    <section class="section contact-section">
+    <section class="section contact-section" style="padding: 70px 30px">
         <div class="container">
 
             <!-- HEADER -->
@@ -14,7 +14,7 @@
             </div>
 
             <!-- FORM -->
-            <div class="contact-card">
+            <div class="contact-card" style="padding-bottom: 30px">
                 <form id="waForm" class="contact-form">
 
                     <div class="form-group">
